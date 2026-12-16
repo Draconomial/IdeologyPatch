@@ -10,7 +10,9 @@
 		<li>1.6</li>
 		<li>1.7</li>
 	</supportedVersions>
-	<description><![CDATA[This mod makes a handful of small tweaks to the Ideology DLC that are intended to make the game a bit more enjoyable without changing the gameplay too much. Each tweak can be toggled on or off in the mod settings. On RimWorld 1.7, optional gameplay changes and convenience features are off by default.
+	<description><![CDATA[Ideology Patch fixes several Ideology DLC bugs and offers optional gameplay and convenience tweaks. Requires Ideology and Harmony.
+
+On RimWorld 1.7, optional tweaks are off by default. Enable them in Mod Settings. Four fixes start enabled: the "Pants only" label correction, pruning that allows pawns to tend to their needs, preventing a repeated relic mood boost after an Archonexus move, and clearing quest guest restrictions from enslaved pawns. Older game versions retain their existing defaults.
 
 <size=18px><color=#5aa9d6>Ideology Memes and Precepts</color></size>
   &#8226; Sets the default physical love precept to free so that people can have premarital sex like they did before Ideology.
@@ -46,6 +48,7 @@ ________________________________________________
 
 <size=18px><color=#5aa9d6>Updates</color></size>
 
+12/16/2026: Released the RimWorld 1.7 port. Optional tweaks now require opt-in. Improved raid and trader caravan generation performance with Look change desired enabled. Fixed styling cache ownership, pruning interval handling, apparel patch compatibility, ritual cooldown polling, and reciprocal starting faction goodwill. Verified on RimWorld 1.7.5028.
 05/30/2026: Add null check when setting faction of a thing
 02/11/2026: Fix performance issue with styling station UI
 11/20/2025: Added compatibility patch for Humanoid Alien Race mod
