@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-	<name>1trickPwnyta's Ideology Patch</name>
-	<author>1trickPwnyta</author>
+	<name>Ideology Patch Continued</name>
+	<author>1trickPwnyta, RealLifeHobgoblin</author>
 	<packageId>ideologypatch.1trickPwnyta</packageId>
 	<modVersion IgnoreIfNoMatchingField="True">1.10.7</modVersion>
 	<supportedVersions>
