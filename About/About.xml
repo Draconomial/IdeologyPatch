@@ -75,7 +75,7 @@ ________________________________________________
 
   &#8226; Mod icon: twitter.com/mouse_draws
 	]]></description>
-	<url>https://github.com/1trickPwnyta/IdeologyPatch</url>
+	<url>https://github.com/Draconomial/IdeologyPatch</url>
 	<modDependencies>
 		<li>
 			<packageId>ludeon.rimworld.ideology</packageId>
