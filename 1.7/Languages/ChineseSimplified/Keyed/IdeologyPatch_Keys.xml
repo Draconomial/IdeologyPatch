@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<IdeologyPatch_DisableAllOptional>禁用所有可选改动</IdeologyPatch_DisableAllOptional>
+	<IdeologyPatch_EnableAllOptional>启用所有可选改动</IdeologyPatch_EnableAllOptional>
+	<IdeologyPatch_MemesPrecepts>文化模因与准则</IdeologyPatch_MemesPrecepts>
+	<IdeologyPatch_Slaves>奴隶</IdeologyPatch_Slaves>
+	<IdeologyPatch_Practices>文化实践</IdeologyPatch_Practices>
+	<IdeologyPatch_Misc>杂项</IdeologyPatch_Misc>
+	<IdeologyPatch_RestartRequired>（需要重启）</IdeologyPatch_RestartRequired>
+	<IdeologyPatch_DisableHumanFoodPlantThought>禁用牧场主种植人类食用作物时的负面心情</IdeologyPatch_DisableHumanFoodPlantThought>
+	<IdeologyPatch_DryadWanderRadius>将树精的活动范围限制在伽兰树的建造半径内</IdeologyPatch_DryadWanderRadius>
+	<IdeologyPatch_PrisonerConversionLetterJumpToPrisoner>在皈依信件中支持直接跳转至囚犯</IdeologyPatch_PrisonerConversionLetterJumpToPrisoner>
+	<IdeologyPatch_PruningTime>修剪伽兰树时不忽略自身需求</IdeologyPatch_PruningTime>
+	<IdeologyPatch_ResearchMissingMemes>禁用研究包含需要特定模因的物品时的警告</IdeologyPatch_ResearchMissingMemes>
+	<IdeologyPatch_RoleChangeUseUntaken>在角色变更对话框中自动选择空缺职位</IdeologyPatch_RoleChangeUseUntaken>
+	<IdeologyPatch_BloodfeedingCorpsesDontCare>嗜血模因添加“尸体：不在意”准则</IdeologyPatch_BloodfeedingCorpsesDontCare>
+	<IdeologyPatch_PremaritalSex>将肉体之爱准则默认设为“自由”</IdeologyPatch_PremaritalSex>
+	<IdeologyPatch_FemaleNudity>将女性着装准则默认设为“裤子”</IdeologyPatch_FemaleNudity>
+	<IdeologyPatch_PantsOnly>将“最多穿裤子”重命名为“仅穿裤子”</IdeologyPatch_PantsOnly>
+	<IdeologyPatch_FungusPreferredDisablesDarkThought>为“真菌：偏好”准则禁用黑暗心情惩罚</IdeologyPatch_FungusPreferredDisablesDarkThought>
+	<IdeologyPatch_DarklightDefault>若存在相应准则，新建灯具默认使用暗光</IdeologyPatch_DarklightDefault>
+	<IdeologyPatch_RitualCooldownMessage>当仪式可以再次举行且无重复惩罚时显示消息</IdeologyPatch_RitualCooldownMessage>
+	<IdeologyPatch_LookChangeDesiredFix>即使启用了生物科技 DLC 也允许出现“想要改变外貌”</IdeologyPatch_LookChangeDesiredFix>
+	<IdeologyPatch_NegativeApparelDesire>如果文化偏好，角色会自动穿戴即使是“负面”的服饰</IdeologyPatch_NegativeApparelDesire>
+	<IdeologyPatch_RelicsCollectedNotAgain>将全部圣物带到新超凡枢纽殖民地时不再重新触发心情加成</IdeologyPatch_RelicsCollectedNotAgain>
+	<IdeologyPatch_ForbidArchonexusCorpses>自动禁止超凡枢纽建筑周围生成的尸体</IdeologyPatch_ForbidArchonexusCorpses>
+	<IdeologyPatch_FactionRelationAdjustment>将敌对派系初始关系调整至其自然好感范围内</IdeologyPatch_FactionRelationAdjustment>
+	<IdeologyPatch_SlavesArentQuestLodgers>绝不将奴隶视为任务相关客人</IdeologyPatch_SlavesArentQuestLodgers>
+	<IdeologyPatch_PaintableIdeoFloors>允许涂刷所有非纺织类的文化地板和地砖</IdeologyPatch_PaintableIdeoFloors>
+	<IdeologyPatch_SlavesWearHumanLeather>即使不喜欢，奴隶也会穿戴人皮奴隶装备</IdeologyPatch_SlavesWearHumanLeather>
+	<IdeologyPatch_SlavesCantRunWild>奴隶无法回归荒野</IdeologyPatch_SlavesCantRunWild>
+	<IdeologyPatch_RitualCanBePerformedAgain>{0} 已可再次举行，且不会产生重复惩罚。</IdeologyPatch_RitualCanBePerformedAgain>
+</LanguageData>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<IdeologyPatch_DisableAllOptional>Отключить все необязательные изменения</IdeologyPatch_DisableAllOptional>
+	<IdeologyPatch_EnableAllOptional>Включить все необязательные изменения</IdeologyPatch_EnableAllOptional>
+	<IdeologyPatch_MemesPrecepts>Мемы и принципы идеологии</IdeologyPatch_MemesPrecepts>
+	<IdeologyPatch_Slaves>Рабы</IdeologyPatch_Slaves>
+	<IdeologyPatch_Practices>Идеологические практики</IdeologyPatch_Practices>
+	<IdeologyPatch_Misc>Разное</IdeologyPatch_Misc>
+	<IdeologyPatch_RestartRequired>(требуется перезапуск)</IdeologyPatch_RestartRequired>
+	<IdeologyPatch_DisableHumanFoodPlantThought>Отключить негативную мысль скотоводов при посадке пищи для людей</IdeologyPatch_DisableHumanFoodPlantThought>
+	<IdeologyPatch_DryadWanderRadius>Ограничить радиус прогулки дриад радиусом запрета строительства дерева Гауранлен</IdeologyPatch_DryadWanderRadius>
+	<IdeologyPatch_PrisonerConversionLetterJumpToPrisoner>Переход к пленнику из письма об обращении</IdeologyPatch_PrisonerConversionLetterJumpToPrisoner>
+	<IdeologyPatch_PruningTime>Не игнорировать потребности при обрезке дерева Гауранлен</IdeologyPatch_PruningTime>
+	<IdeologyPatch_ResearchMissingMemes>Отключить предупреждение, когда исследование открывает предметы, требующие определённых мемов</IdeologyPatch_ResearchMissingMemes>
+	<IdeologyPatch_RoleChangeUseUntaken>Автоматически выбирать незанятую роль в окне смены роли</IdeologyPatch_RoleChangeUseUntaken>
+	<IdeologyPatch_BloodfeedingCorpsesDontCare>Мем «Кровопийство» добавляет принцип «Трупы: безразлично»</IdeologyPatch_BloodfeedingCorpsesDontCare>
+	<IdeologyPatch_PremaritalSex>Установить принцип физической любви по умолчанию на «Свободная»</IdeologyPatch_PremaritalSex>
+	<IdeologyPatch_FemaleNudity>Установить принцип женской одежды по умолчанию на «Штаны»</IdeologyPatch_FemaleNudity>
+	<IdeologyPatch_PantsOnly>Переименовать «Максимум штаны» в «Только штаны»</IdeologyPatch_PantsOnly>
+	<IdeologyPatch_FungusPreferredDisablesDarkThought>Отключить штраф настроения за темноту при принципе «Грибы: предпочтительно»</IdeologyPatch_FungusPreferredDisablesDarkThought>
+	<IdeologyPatch_DarklightDefault>Новые светильники по умолчанию используют тёмный свет, если активен нужный принцип</IdeologyPatch_DarklightDefault>
+	<IdeologyPatch_RitualCooldownMessage>Показывать сообщение, когда ритуал снова можно провести без штрафа за повтор</IdeologyPatch_RitualCooldownMessage>
+	<IdeologyPatch_LookChangeDesiredFix>Разрешить желание сменить внешность даже при включённом Biotech</IdeologyPatch_LookChangeDesiredFix>
+	<IdeologyPatch_NegativeApparelDesire>Пешки автоматически надевают даже «негативную» одежду, если она предпочтительна в их идеологии</IdeologyPatch_NegativeApparelDesire>
+	<IdeologyPatch_RelicsCollectedNotAgain>Перенос всех реликвий в новую колонию архонексуса не даёт повторный бонус настроения</IdeologyPatch_RelicsCollectedNotAgain>
+	<IdeologyPatch_ForbidArchonexusCorpses>Автоматически запрещать трупы, появляющиеся рядом со структурами архонексуса</IdeologyPatch_ForbidArchonexusCorpses>
+	<IdeologyPatch_FactionRelationAdjustment>Привести начальные отношения враждебных фракций в естественный диапазон репутации</IdeologyPatch_FactionRelationAdjustment>
+	<IdeologyPatch_SlavesArentQuestLodgers>Никогда не считать рабов гостями из заданий</IdeologyPatch_SlavesArentQuestLodgers>
+	<IdeologyPatch_PaintableIdeoFloors>Разрешить покраску всех нетекстильных идеологических полов и плит</IdeologyPatch_PaintableIdeoFloors>
+	<IdeologyPatch_SlavesWearHumanLeather>Рабы носят рабскую одежду из человеческой кожи, даже если она им не нравится</IdeologyPatch_SlavesWearHumanLeather>
+	<IdeologyPatch_SlavesCantRunWild>Рабы не могут одичать</IdeologyPatch_SlavesCantRunWild>
+	<IdeologyPatch_RitualCanBePerformedAgain>{0} снова можно провести без штрафа за повтор.</IdeologyPatch_RitualCanBePerformedAgain>
+</LanguageData>
